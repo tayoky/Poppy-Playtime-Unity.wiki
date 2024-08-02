@@ -14,10 +14,10 @@ the hand api is very simple in your script you can use every Unity function (e.g
 ## functions
 |function|description|
 |--------|-----------|
-|OnFire|call evry time you shoot the hand ,if CanFire is false call evry time you press the mouse button|
-|OnGrab|call evry time you grab on object (take an Transform parameter of the object)|
+|OnFire|call every time you shoot the hand ,if CanFire is false call evry time you press the mouse button|
+|OnGrab|call every time you grab on object (take an Transform parameter of the object)|
 |OnRetract|call when you finsish retract|
-|Pull|call evrey *Fixed* frame of pulling |
+|Pull|call every *Fixed* frame of pulling |
 
 ## exemple
 because human learn more easily with exemple this is an exemple
