@@ -1,6 +1,6 @@
 Welcome to the Poppy-Playtime-Unity wiki!
 
-# litle presentation
+# little presentation
 Poppy-Playtime-Unity(PPU) is an open source project for create your own poppy playtime fan game with unity
 
 # feature
