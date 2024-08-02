@@ -21,7 +21,8 @@ the hand api is very simple in your script you can use evry Unity function (e.g.
 
 ## exemple
 because human learn more easily with exemple this is an exemple
-```using system;
+```
+using system;
 using UnityEngine;
 pulbic class DemoHand : MonoBehaviour 
 {
@@ -30,5 +31,6 @@ pulbic class DemoHand : MonoBehaviour
     {
         Debug.log("you have grab object : " + grabed_obj.name);
     }
-}```
+}
+```
 this script log on the console the object you grab
